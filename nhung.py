@@ -82,4 +82,4 @@ st.pyplot(fig)
 
 # 7. Thông tin người thực hiện (chữ nhỏ ở cuối trang)
 st.divider()
-st.caption("Người thực hiện: [Nhập Họ và tên của bạn] - MSSV: [Nhập MSSV của bạn]")
+st.caption("Người thực hiện: [Nguyễn Lê Phương Nhung] - MSSV: [045308001034]")
